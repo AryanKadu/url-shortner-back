@@ -25,7 +25,7 @@ router.post('/shorten', async (req, res) => {
         res.json({
             originalUrl: url.originalUrl,
             shortCode: url.shortCode,
-            shortUrl: `http://localhost:5000/${url.shortCode}`
+            shortUrl: `https://url-shortner-back-7xsy.onrender.com/${url.shortCode}`
         });
     } catch (error) {
         res.status(500).json({ error: 'Server error' });
